@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2a9bbd" stop-opacity=".02"/><stop offset="1" stop-color="#0b6d91" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="ship" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9b42"/><stop offset="1" stop-color="#e85c23"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <path d="M0 660 Q220 630 430 660 T860 660 T1290 660 T1720 660 V900 H0Z" fill="url(#sea)"/>
+  <g opacity=".35" stroke="#9ceaff" stroke-width="3"><path d="M0 710 Q180 680 360 710 T720 710 T1080 710 T1440 710 T1800 710"/><path d="M0 755 Q180 725 360 755 T720 755 T1080 755 T1440 755 T1800 755"/></g>
+  <g filter="url(#glow)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-620 0;1780 0" dur="32s" repeatCount="indefinite"/>
+      <g transform="translate(0 0)">
+        <path d="M140 650 L520 650 L470 710 L205 710Z" fill="#092b45" stroke="#9ceaff" stroke-width="3"/>
+        <path d="M205 610 H275 V650 H205Z" fill="#e9f5fb"/><path d="M280 610 H350 V650 H280Z" fill="#f28b32"/><path d="M355 610 H425 V650 H355Z" fill="#e9f5fb"/>
+        <path d="M205 565 H275 V605 H205Z" fill="#f28b32"/><path d="M280 565 H350 V605 H280Z" fill="#e9f5fb"/><path d="M355 565 H425 V605 H355Z" fill="#f28b32"/>
+        <path d="M445 570 H485 V650 H445Z" fill="#e9f5fb"/><path d="M485 590 H510 V650 H485Z" fill="#f28b32"/>
+        <path d="M115 715 Q250 755 510 715" stroke="#b8efff" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-500 0;1900 0" dur="19s" begin="-8s" repeatCount="indefinite"/>
+      <g transform="translate(0 0)" fill="#fff"><path d="M120 245 L250 215 L310 225 L260 240 L210 245 L260 253 L310 270 L250 278 L120 250 L75 265 L90 245 L75 225Z"/><path d="M210 240 L235 190 L255 190 L248 242Z"/><path d="M210 250 L235 295 L255 295 L248 250Z"/></g>
+      <path d="M80 290 H15" stroke="#d7f5ff" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+    </g>
+  </g>
+</svg>
